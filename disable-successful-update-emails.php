@@ -7,6 +7,10 @@ Author: Localboost
 Author URI: https://localboost.com/
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
+
+GitHub Plugin URI: joethomas/disable-successful-update-emails
+Primary Branch: main
+
 */
 
 defined( 'ABSPATH' ) || exit;
