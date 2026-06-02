@@ -2,7 +2,7 @@
 /*
 Plugin Name: Disable Successful Update Emails
 Description: Disables auto-update emails for core, plugins, and themes unless an update fails (or a core update is marked critical).
-Version: 1.0
+Version: 1.0.1
 Author: Localboost
 Author URI: https://localboost.com/
 License: GPLv3 or later
